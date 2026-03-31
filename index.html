@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №11</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+    <header class="site-header">
+        <div class="container">
+            <div class="main-header">
+                <a href="#hero" class="logo">Lab11_web</a>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#hero">Головна</a></li>
+                        <li><a href="#features">Переваги</a></li>
+                        <li><a href="#catalog">Каталог</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-content">
+                        <span class="hero-label">Лабораторна робота №11</span>
+                        <h1>Верстання сторінки на Flex-блоках за макетом. Робота з Figma.</h1>
+                        <p>
+                            На цій сторінці продемонстровано використання Flexbox для побудови
+                            сучасного макета. Використано гнучкий header, секцію переваг,
+                            каталог товарів із перенесенням карток та футер, який коректно
+                            розташовується внизу сторінки.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="#catalog" class="btn btn-primary">Перейти до каталогу</a>
+                            <a href="#features" class="btn btn-secondary">Переглянути переваги</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-card">
+                        <h2>Що показує ця лабораторна</h2>
+                        <ul class="hero-list">
+                            <li>display: flex для header та секцій</li>
+                            <li>justify-content і align-items</li>
+                            <li>gap для контрольованих відступів</li>
+                            <li>flex-wrap для багаторядкового каталогу</li>
+                            <li>sticky footer через wrapper і main</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Переваги Flexbox</h2>
+                    <p>
+                        Flexbox дозволяє швидко та чисто створювати гнучкі компоненти інтерфейсу
+                        без застарілих підходів на зразок float для побудови сіток.
+                    </p>
+                </div>
+
+                <div class="features">
+                    <article class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Швидкість верстання</h3>
+                        <p>
+                            Гнучке вирівнювання елементів у рядок або в стовпчик дозволяє
+                            значно швидше будувати макети різної складності.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Точне вирівнювання</h3>
+                        <p>
+                            За допомогою justify-content та align-items легко контролювати
+                            розташування елементів по головній і поперечній осях.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Адаптивність</h3>
+                        <p>
+                            Flexbox добре працює на різних розмірах екранів і дозволяє
+                            швидко перебудовувати структуру сторінки під мобільні пристрої.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section" id="catalog">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Каталог товарів</h2>
+                    <p>
+                        У цьому блоці використано Flexbox із flex-wrap.
+                    </p>
+                </div>
+
+                <div class="catalog">
+                    <article class="product-item">
+                        <div class="product-image-box">
+                            <img src="garmin.jpeg" alt="Смартгодинник Garmin" class="product-image">
+                        </div>
+                        <h3>Garmin Smart Watch</h3>
+                        <p>
+                            Найсучасніший тактичний смарт-годинник.
+                            З tactix 8 ви будете на висоті. Це оптимальний тактичний смарт-годинник з дисплеєм, що заряджається від сонячної енергії.
+                        </p>
+                        <div class="product-bottom">
+                            <span class="price">57 000 грн</span>
+                            <button type="button">Купити</button>
+                        </div>
+                    </article>
+
+                    <article class="product-item">
+                        <div class="product-image-box">
+                            <img src="marshall.jpeg" alt="Портативна колонка Marshall" class="product-image">
+                        </div>
+                        <h3>Marshall Speaker</h3>
+                        <p>
+                            Портативна колонка Marshall.
+                            Emberton II видає насичений, чистий і гучний звук, як і замислювалося виконавцем.
+                        </p>
+                        <div class="product-bottom">
+                            <span class="price">3 499 грн</span>
+                            <button type="button">Купити</button>
+                        </div>
+                    </article>
+
+                    <article class="product-item">
+                        <div class="product-image-box">
+                            <img src="samsung.jpeg" alt="Навушники Samsung" class="product-image">
+                        </div>
+                        <h3>Samsung Earbuds</h3>
+                        <p>
+                            Навушники Samsung Galaxy Buds3 Pro.
+                            Звучання нового покоління. Чистота звуку, яка дає змогу почути все до дрібниць, ось на що здатна 24-бітна технологія CODEC.
+                        </p>
+                        <div class="product-bottom">
+                            <span class="price">9 799 грн</span>
+                            <button type="button">Купити</button>
+                        </div>
+                    </article>
+
+                    <article class="product-item">
+                        <div class="product-image-box">
+                            <img src="Nexen_Nfera.jpeg" alt="Nexen Nfera Sport" class="product-image">
+                        </div>
+                        <h3>Nexen Nfera Sport</h3>
+                        <p>
+                            Nexen Tire це глобальний лідер у виробництві високоякісних автошин, що пропонує широкий асортимент продукції для різних типів автомобілів та умов експлуатації.
+                        </p>
+                        <div class="product-bottom">
+                            <span class="price">3 499 грн</span>
+                            <button type="button">Купити</button>
+                        </div>
+                    </article>
+
+                    <article class="product-item">
+                        <div class="product-image-box">
+                            <img src="acer_aspire.jpeg" alt="Acer Aspire Go" class="product-image">
+                        </div>
+                        <h3>Acer Aspire Go</h3>
+                        <p>
+                            Ноутбук Acer Aspire Go 15 AG15-72P-51SC NX.JSVEU.00V Pure Silver 15.6 IPS Full HD Intel Core 5 120U RAM 16 ГБ SSD 512 ГБ.
+                        </p>
+                        <div class="product-bottom">
+                            <span class="price">25 299 грн</span>
+                            <button type="button">Купити</button>
+                        </div>
+                    </article>
+
+                    <article class="product-item">
+                        <div class="product-image-box">
+                            <img src="EcoFlow.jpeg" alt="EcoFlow Delta 3" class="product-image">
+                        </div>
+                        <h3>EcoFlow Delta 3</h3>
+                        <p>
+                            Зарядна станція EcoFlow Delta 3 Classic 1800 Вт 1024 Втч LiFePO4 EFDELTA3C-EU-CBox-L.
+                        </p>
+                        <div class="product-bottom">
+                            <span class="price">29 299 грн</span>
+                            <button type="button">Купити</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer" id="footer">
+        <div class="container">
+            <div class="footer-layout">
+                <div class="footer-brand">
+                    <h3>Lab11_web</h3>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#hero">Головна</a>
+                    <a href="#features">Переваги</a>
+                    <a href="#catalog">Каталог</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
